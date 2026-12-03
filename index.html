@@ -787,16 +787,21 @@
 
         /* Photo de la Kaaba sur téléphone */
         @media (max-width: 768px) {
-            .hero { display: block; padding: 86px 0 35px; background: #000 !important; }
+            .hero { --photo: min(105vw, 50vh); --photo: min(105vw, 50svh); display: block; padding: 86px 0 35px; background: #000 !important; }
             .hero::before { display: none; }
-            .hero::after { content: ''; position: absolute; top: 86px; left: 0; width: 100%; height: 115vw; max-height: 62vh;
-                background: linear-gradient(to bottom, transparent 58%, #000 90%), url('hero-mobile.jpg') center 30% / cover no-repeat; }
-            .hero-container { display: flex; flex-direction: column; gap: 18px; padding: calc(min(115vw, 62vh) - 80px) 20px 0; position: relative; z-index: 2; }
+            .hero::after { content: ''; position: absolute; top: 86px; left: 0; width: 100%; height: var(--photo);
+                background: linear-gradient(to bottom, transparent 58%, #000 90%), url('hero-mobile.jpg') center 5% / cover no-repeat; }
+            .hero-container { display: flex; flex-direction: column; gap: 12px; padding: calc(var(--photo) - 90px) 20px 0; position: relative; z-index: 2; }
             .hero-left { display: contents; }
             .hero-left h1 { order: 1; color: #fff; text-shadow: none; margin: 0; }
             .hero-right { order: 2; }
             .hero .btn-essai { border: 2px solid var(--gold-primary); }
             .hero-left p.hero-text { order: 3; color: #f1ead9; text-shadow: none; }
+            .hero-left h1 { font-size: 1.9rem; line-height: 1.15; }
+            .hero-right .cta-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+            .hero-right .btn-essai { grid-column: 1 / -1; }
+            .hero .btn-contact { padding: 11px 10px; font-size: 0.95rem; gap: 8px; }
+            .hero-left p.hero-text { font-size: 0.88rem; line-height: 1.55; }
         }
 
     </style>

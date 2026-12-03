@@ -641,7 +641,7 @@
             }
 
             .nav-links.active {
-                max-height: 350px;
+                max-height: 420px;
                 padding: 20px;
             }
 
@@ -739,6 +739,16 @@
     }
 }
 
+
+        /* Essai gratuit, étapes et offres */
+        .btn-essai { background-color: var(--green-accent); color: #fff; text-align: center; }
+        .info-grid { display: grid; gap: 30px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+        .info-card { background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: 16px; padding: 30px 25px; text-align: center; box-shadow: var(--shadow-soft); }
+        .info-card h3 { color: var(--green-accent); font-size: 1.2rem; margin: 12px 0; }
+        .info-card p { color: var(--text-muted); line-height: 1.7; }
+        .info-card .badge-num { display: inline-flex; width: 50px; height: 50px; border-radius: 50%; align-items: center; justify-content: center; background: rgba(184, 134, 11, 0.12); color: var(--gold-dark); font-weight: 700; font-size: 1.3rem; }
+        .section-cta { max-width: 420px; margin: 35px auto 0; }
+
     </style>
 </head>
 <body>
@@ -756,6 +766,7 @@
             <li><a href="#matieres">Matières</a></li>
             <li><a href="#modalites">Modalités</a></li>
             <li><a href="#tarifs">Tarifs</a></li>
+            <li><a href="#offres">Offres</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
@@ -775,6 +786,9 @@
                     Contactez-nous pour prendre votre séance gratuite !
                 </div>
                 <div class="cta-buttons">
+                    <a href="https://wa.me/213555483522?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20s%C3%A9ance%20d%27essai%20gratuite." class="btn-contact btn-essai" target="_blank" rel="noopener noreferrer">
+                        Séance d'essai gratuite (30 min)
+                    </a>
                     <a href="https://wa.me/213555483522" class="btn-contact btn-whatsapp" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-whatsapp"></i> WhatsApp
                     </a>
@@ -783,6 +797,31 @@
                     </a>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Comment commencer -->
+    <section id="commencer" class="section">
+        <h2 class="section-title">Comment commencer ?</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <span class="badge-num">1</span>
+                <h3>Contactez-nous</h3>
+                <p>Écrivez-nous sur WhatsApp ou Telegram.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge-num">2</span>
+                <h3>Essai gratuit</h3>
+                <p>Une séance de 30 minutes avec un test de niveau.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge-num">3</span>
+                <h3>Commencez vos cours</h3>
+                <p>Choisissez votre formule et vos horaires.</p>
+            </div>
+        </div>
+        <div class="section-cta">
+            <a href="https://wa.me/213555483522?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20s%C3%A9ance%20d%27essai%20gratuite." class="btn-contact btn-essai" target="_blank" rel="noopener noreferrer">Réserver ma séance gratuite</a>
         </div>
     </section>
 
@@ -876,6 +915,23 @@
         </div>
         <div class="no-fees">
             <i class="fas fa-star"></i> Tarifs symboliques — <strong>Sans frais d'inscription !</strong>
+        </div>
+    </section>
+
+    <!-- Offres -->
+    <section id="offres" class="section">
+        <h2 class="section-title">Nos Offres</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <span class="badge-num"><i class="fas fa-people-roof"></i></span>
+                <h3>Offre familles</h3>
+                <p>10 % de réduction sur le premier mois d’abonnement à partir de 3 enfants inscrits.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge-num"><i class="fas fa-user-plus"></i></span>
+                <h3>Invitez un ami</h3>
+                <p>1 heure de cours offerte pour chaque parrainage.</p>
+            </div>
         </div>
     </section>
 

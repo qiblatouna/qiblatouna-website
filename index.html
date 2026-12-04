@@ -829,8 +829,8 @@
         @media (min-width: 769px) {
             .hero { background: #000; min-height: max(640px, 100vh); padding: 120px 40px 40px; }
             .hero::before { display: none; }
-            .hero::after { content: ''; position: absolute; top: 90px; bottom: 0; right: 0; width: 52%;
-                background: linear-gradient(to right, #000 0%, transparent 18%), linear-gradient(to top, #000 0%, transparent 10%), url('hero-desktop.jpg') center / contain no-repeat; }
+            .hero::after { content: ''; position: absolute; top: 90px; bottom: 0; right: 0; width: min(56%, calc((max(640px, 100vh) - 90px) * 1.044));
+                background: linear-gradient(to right, #000 0%, rgba(0,0,0,0.75) 12%, rgba(0,0,0,0.35) 26%, transparent 42%), linear-gradient(to top, #000 0%, transparent 12%), url('hero-desktop.jpg') center top / cover no-repeat; }
             .hero-container { display: flex; flex-direction: column; align-items: center; gap: 28px; width: 48%; max-width: none; margin-right: auto; }
             .hero-left { margin: 0; padding: 0; }
             .hero-left h1 { color: #fff; text-shadow: none; font-size: clamp(2.2rem, 4vw, 3.8rem); }

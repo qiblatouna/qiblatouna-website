@@ -652,7 +652,7 @@
             }
 
             .nav-links.active {
-                max-height: 420px;
+                max-height: 480px;
                 padding: 20px;
             }
 
@@ -849,6 +849,19 @@
         /* Grand titre : police plus lisse */
         .hero .hero-left h1 { font-family: 'Cinzel', serif; font-weight: 700; letter-spacing: 1px; line-height: 1.2; }
 
+        /* Enseignants */
+        .prof-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: start; }
+        .prof-card { background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: 16px; padding: 20px; box-shadow: var(--shadow-soft); }
+        .prof-card summary { cursor: pointer; list-style: none; text-align: center; }
+        .prof-card summary::-webkit-details-marker { display: none; }
+        .prof-card summary h3 { color: var(--green-accent); font-family: 'Cinzel', serif; font-size: 1.3rem; }
+        .prof-card summary p { color: var(--text-muted); font-size: 0.9rem; margin: 6px 0 10px; }
+        .prof-more { color: var(--gold-dark); font-weight: 600; font-size: 0.9rem; }
+        .prof-more::after { content: ' +'; }
+        .prof-card[open] .prof-more::after { content: ' −'; }
+        .prof-card h4 { color: var(--green-accent); font-size: 0.95rem; margin: 16px 0 6px; }
+        .prof-card ul { padding-left: 18px; color: var(--text-muted); font-size: 0.88rem; line-height: 1.6; }
+
     </style>
 </head>
 <body>
@@ -865,6 +878,7 @@
             <li><a href="#accueil">Accueil</a></li>
             <li><a href="#matieres">Matières</a></li>
             <li><a href="#modalites">Modalités</a></li>
+            <li><a href="#enseignants">Enseignants</a></li>
             <li><a href="#tarifs">Tarifs</a></li>
             <li><a href="#offres">Offres</a></li>
             <li><a href="#faq">FAQ</a></li>
@@ -988,6 +1002,99 @@
             <div class="badge-non-mixte">
                 <i class="fas fa-shield-halved"></i> Enseignement Non Mixte
             </div>
+        </div>
+    </section>
+
+    <!-- Enseignants -->
+    <section id="enseignants" class="section">
+        <h2 class="section-title">Nos Enseignants</h2>
+        <div class="prof-grid">
+            <details class="prof-card">
+                <summary><h3>Oum el-baraa</h3><p>Coran, Tajwid, Tafsir, Hadith, Fiqh, ‘Aqîda</p><span class="prof-more">Voir le parcours</span></summary>
+                <h4>Formation</h4>
+                <ul>
+                    <li>Licence en Sciences islamiques – spécialité Fondements du Fiqh</li>
+                    <li>Baccalauréat scientifique</li>
+                    <li>Programme de qualification des enseignantes du Coran</li>
+                    <li>Formation à la Maqra’a de l’Imam Nâfi‘</li>
+                    <li>Ijâza dans Al-Jazariyya</li>
+                    <li>Ijâza dans Tuhfat al-Atfâl</li>
+                    <li>Formation aux méthodes de mémorisation et de consolidation du Coran</li>
+                    <li>Formation à l’évaluation et au classement des erreurs des apprenantes</li>
+                    <li>Formation aux méthodes An-Nouraniya et Al-Baghdadiya pour l’apprentissage et l’enseignement de la lecture du Coran</li>
+                </ul>
+                <h4>Expérience</h4>
+                <ul>
+                    <li>14 ans d’enseignement du Tafsir, du Hadith et du Fiqh</li>
+                    <li>9 ans d’enseignement et de mémorisation du Coran, notamment selon la riwâya de Warsh ‘an Nâfi‘</li>
+                    <li>6 ans d’enseignement en classes préparatoires</li>
+                    <li>3 ans de supervision d’une école coranique et d’un espace de prière pour femmes</li>
+                </ul>
+                <h4>Points forts</h4>
+                <ul>
+                    <li>Expérience approfondie dans l’enseignement des sciences islamiques</li>
+                    <li>Accompagnement de différents niveaux</li>
+                    <li>Expérience avec les enfants, les jeunes filles et les femmes</li>
+                    <li>Spécialisation dans l’enseignement et la mémorisation du Coran</li>
+                </ul>
+            </details>
+            <details class="prof-card">
+                <summary><h3>Abou Lamis</h3><p>Arabe, Coran, religion et mathématiques</p><span class="prof-more">Voir le parcours</span></summary>
+                <h4>Expérience professionnelle</h4>
+                <ul>
+                    <li>Baccalauréat algérien en mathématiques, mention Très bien</li>
+                    <li>Master en informatique</li>
+                    <li>Ingénieur en informatique</li>
+                    <li>Enseignant de mathématiques depuis 2020 en Algérie (niveau lycée)</li>
+                    <li>Enseignant en ligne d’arabe, de religion, du Coran et de mathématiques</li>
+                </ul>
+                <h4>Expérience religieuse</h4>
+                <ul>
+                    <li>A mémorisé le Coran selon la lecture Hafs</li>
+                    <li>A mémorisé et étudié différentes épîtres : Al-Adhkâr wal-Âdâb, Nawâqid al-Islâm, Al-Usûl ath-Thalâtha, Al-Qawâ‘id al-Arba‘, Kitâb at-Tawhîd, Al-Arba‘ûn an-Nawawiyya, Tuhfat al-Atfâl, Shurût as-Salât wa Arkânuhâ wa Wâjibâtuhâ, Al-‘Aqîda</li>
+                    <li>Imam et muezzin dans une mosquée à Alger</li>
+                    <li>A participé aux cours de plusieurs savants en Algérie et en Arabie, notamment Cheikh Ar-Rouhayli et Cheikh Abd Ar-Razzaq Al-Badr</li>
+                </ul>
+                <h4>Attestations et Ijāzāt — sous la supervision de Cheikh Abdul Muhsin Al-Qasim (imam et prédicateur de la Mosquée du Prophète)</h4>
+                <ul>
+                    <li>Ijāzah avec Isnad (chaîne continue) dans Boulough Al-Maram et Zād Al-Mustaqni‘</li>
+                    <li>Ijāzah dans la méthode Al-Qā’idah Al-Madaniyyah (lecture pour débutants)</li>
+                    <li>Réussite à la formation Fiqh Al-Hajj : Excellent (100 %)</li>
+                    <li>Réussite au programme Tuhfat Al-Atfal (règles du Tajweed) : Excellent (100 %)</li>
+                </ul>
+                <h4>Sous la supervision de Cheikh Salih Al-Osaimi</h4>
+                <ul>
+                    <li>Validation d’Al-Ādāb Al-‘Ashra (Excellent) et de Miftah Al-Fiqh (Très bien)</li>
+                </ul>
+            </details>
+            <details class="prof-card">
+                <summary><h3>Abou el-baraa</h3><p>Coran, Tajwid, Tafsir, Hadith, Fiqh, ‘Aqîda</p><span class="prof-more">Voir le parcours</span></summary>
+                <h4>Formation</h4>
+                <ul>
+                    <li>Licence en Fondements du droit islamique (Usûl al-Fiqh) – Université d’Alger, 1996</li>
+                    <li>Licence en Sciences du Hadith – Université Islamique de Médine, 2002</li>
+                    <li>Progression dans les cercles d’apprentissage et de mémorisation du Coran, jusqu’à sa mémorisation complète</li>
+                    <li>Participation à des cercles d’étude auprès de savants et enseignants d’Algérie : ‘Aqîda et Fiqh</li>
+                    <li>Participation à des cours et cercles d’étude auprès de savants et enseignants de Médine</li>
+                    <li>Étude et suivi des cours du Cheikh Ibn Bâz et du Cheikh Ibn ‘Uthaymîn</li>
+                </ul>
+                <h4>Expérience</h4>
+                <ul>
+                    <li>Enseignement et encadrement dans des cercles de mémorisation du Coran à la mosquée</li>
+                    <li>Enseignement de certaines sciences islamiques à la mosquée</li>
+                    <li>Expérience au sein de l’administration du Doyenné de la Recherche Scientifique de l’Université Islamique de Médine</li>
+                    <li>Enseignement à l’École Saoudienne en Algérie</li>
+                    <li>Cours particuliers à domicile</li>
+                    <li>Enseignement en ligne</li>
+                </ul>
+                <h4>Points forts</h4>
+                <ul>
+                    <li>Formation universitaire en sciences islamiques</li>
+                    <li>Spécialisation en Fiqh et Sciences du Hadith</li>
+                    <li>Plusieurs années d’expérience dans l’enseignement</li>
+                    <li>Expérience dans l’enseignement en ligne</li>
+                </ul>
+            </details>
         </div>
     </section>
 

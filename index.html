@@ -8,7 +8,7 @@
     <meta name="description" content="Cours en ligne d'arabe, de Coran et de sciences islamiques pour enfants, adolescents et adultes. Séance d'essai gratuite.">
     <meta property="og:title" content="Qiblatouna Académie">
     <meta property="og:description" content="Arabe, Coran et sciences islamiques en ligne. Séance d'essai gratuite.">
-    <meta property="og:image" content="https://qiblatouna.netlify.app/og-image.jpg">
+    <meta property="og:image" content="https://qiblatouna.netlify.app/og-image-2.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:type" content="website">
@@ -17,13 +17,16 @@
     <meta property="og:url" content="https://qiblatouna.netlify.app/">
     <link rel="icon" type="image/png" href="Picsart.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preload" as="image" href="hero-mobile-3.jpg" media="(max-width: 768px)" fetchpriority="high">
     <!-- Fonts Google -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
     
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <style>
         :root {
@@ -119,7 +122,7 @@
             align-items: center;
             justify-content: center;
             padding: 160px 40px 90px;
-            background-image: url('bg.jpg');
+            background-color: #000;
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -307,7 +310,7 @@
             border: 1px solid var(--border-gold);
         }
 
-        .matiere-card h3, .modalite-box h4 {
+        .matiere-card h3, .modalite-box h3 {
             font-family: 'Cinzel', serif;
             font-size: 1.3rem;
             color: var(--green-accent);
@@ -729,7 +732,7 @@
 
         /* Par défaut (Ordinateur) */
 .hero {
-    background-image: url('bg.jpg');
+    background-color: #000;
     background-size: cover;
     background-position: center;
 }
@@ -780,7 +783,7 @@
             .info-card h3 { margin: 0; font-size: 1rem; }
             .info-card p { font-size: 0.88rem; line-height: 1.5; }
             .price-card { display: grid; grid-template-columns: 1fr auto; align-items: center; text-align: left; padding: 14px 16px; column-gap: 10px; }
-            .price-card h4 { grid-column: 1; grid-row: 1; }
+            .price-card h3 { grid-column: 1; grid-row: 1; }
             .price-card p { grid-column: 1; grid-row: 2; }
             .price-amount { grid-column: 2; grid-row: 1 / span 2; font-size: 1.6rem; margin: 0; text-align: right; }
             .price-amount span { display: block; font-size: 0.75rem; }
@@ -797,7 +800,7 @@
             .hero { --photo: min(105vw, 50vh); --photo: min(105vw, 50svh); display: block; padding: 86px 0 35px; background: #000 !important; }
             .hero::before { display: none; }
             .hero::after { content: ''; position: absolute; top: 86px; left: 0; width: 100%; height: var(--photo);
-                background: linear-gradient(to bottom, transparent 74%, #000 100%), url('hero-mobile-2.jpg') center top / cover no-repeat; }
+                background: linear-gradient(to bottom, transparent 74%, #000 100%), url('hero-mobile-3.jpg') center top / cover no-repeat; }
             .hero-container { display: flex; flex-direction: column; gap: 12px; padding: calc(var(--photo) - 75px) 20px 0; position: relative; z-index: 2; }
             .hero-left { display: contents; }
             .hero-left h1 { order: 1; color: #fff; text-shadow: none; margin: 0; }
@@ -812,10 +815,35 @@
         }
 
 
+        /* Menu mobile : vertical dès l'ouverture */
+        @media (max-width: 992px) {
+            .nav-links { flex-wrap: nowrap; transition: max-height 0.25s ease, padding 0.25s ease; }
+        }
+
         /* Contraste */
         .float-btn.whatsapp-float { background-color: #12803f; }
         .float-btn.telegram-float { background-color: #0073ad; }
         .nav-links a:hover, .nav-links a.active-link { color: var(--gold-dark) !important; }
+
+        /* Photo de la Kaaba sur ordinateur et tablette */
+        @media (min-width: 769px) {
+            .hero { background: #000; min-height: max(640px, 100vh); padding: 120px 40px 40px; }
+            .hero::before { display: none; }
+            .hero::after { content: ''; position: absolute; top: 90px; bottom: 0; right: 0; width: 52%;
+                background: linear-gradient(to right, #000 0%, transparent 18%), linear-gradient(to top, #000 0%, transparent 10%), url('hero-desktop.jpg') center / contain no-repeat; }
+            .hero-container { display: flex; flex-direction: column; align-items: center; gap: 28px; width: 48%; max-width: none; margin-right: auto; }
+            .hero-left { margin: 0; padding: 0; }
+            .hero-left h1 { color: #fff; text-shadow: none; font-size: clamp(2.2rem, 4vw, 3.8rem); }
+            .hero-left p.hero-text { color: #f1ead9; text-shadow: none; font-size: 1.1rem; }
+            .hero-right { padding: 0; }
+            .hero .btn-essai { border: 2px solid var(--gold-primary); }
+        }
+
+        /* Accessibilité */
+        .logo-container img, .footer-brand-col img { width: auto; }
+        .price-card h3 { font-size: 1rem; }
+        .btn-contact.btn-whatsapp { background-color: #12803f; }
+        .btn-contact.btn-telegram { background-color: #0073ad; }
 
     </style>
 </head>
@@ -824,7 +852,7 @@
     <!-- Navigation -->
     <nav>
         <div class="logo-container">
-            <img src="logo.png" alt="QIBLATOUNA ACADÉMIE">
+            <img width="600" height="200" src="logo.png" alt="QIBLATOUNA ACADÉMIE">
         </div>
         <button class="menu-toggle" id="mobile-menu-btn" aria-label="Menu">
             <i class="fas fa-bars"></i>
@@ -840,6 +868,7 @@
         </ul>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <section id="accueil" class="hero">
         <div class="hero-container">
@@ -939,15 +968,15 @@
         <h2 class="section-title">Modalités des Cours</h2>
         <div class="modalites-grid">
             <div class="modalite-box">
-                <h4><i class="fas fa-video"></i> Format des cours</h4>
+                <h3><i class="fas fa-video"></i> Format des cours</h3>
                 <p>Cours en ligne en direct via <strong>Zoom</strong> ou <strong>Telegram</strong>. Disponible en séance individuelle, en binôme ou en petits groupes.</p>
             </div>
             <div class="modalite-box">
-                <h4><i class="fas fa-users"></i> Public concerné</h4>
+                <h3><i class="fas fa-users"></i> Public concerné</h3>
                 <p>Enfants, adolescents et adultes. Nos méthodes pédagogiques sont rigoureusement adaptées à chaque tranche d'âge.</p>
             </div>
             <div class="modalite-box">
-                <h4><i class="fas fa-clock"></i> Organisation flexible</h4>
+                <h3><i class="fas fa-clock"></i> Organisation flexible</h3>
                 <p>Emploi du temps aménagé selon vos disponibilités avec un rythme d'apprentissage personnalisé.</p>
             </div>
         </div>
@@ -963,17 +992,17 @@
         <h2 class="section-title">Nos Tarifs</h2>
         <div class="pricing-grid">
             <div class="price-card">
-                <h4>Individuel</h4>
+                <h3>Individuel</h3>
                 <div class="price-amount">6 € <span>/h</span></div>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Accompagnement 100 % sur mesure</p>
             </div>
             <div class="price-card">
-                <h4>Binôme</h4>
+                <h3>Binôme</h3>
                 <div class="price-amount">4 € <span>/h par élève</span></div>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Apprentissage à deux personnes</p>
             </div>
             <div class="price-card">
-                <h4>Petit Groupe</h4>
+                <h3>Petit Groupe</h3>
                 <div class="price-amount">3,50 € <span>/h par élève</span></div>
                 <p style="color: var(--text-muted); font-size: 0.9rem;">Groupe de 3 à 6 élèves</p>
             </div>
@@ -1044,11 +1073,13 @@
     </section>
 
     <!-- Footer (النسخة النهائية المنظمة والمعدلة) -->
+    </main>
+
     <footer id="contact">
         <div class="footer-content">
             <!-- 1. قسم التواصل على اليسار -->
             <div class="footer-col footer-contact-col">
-                <h4 class="footer-heading">Contactez-nous</h4>
+                <h3 class="footer-heading">Contactez-nous</h3>
                 <ul class="footer-contact-list">
                     <li>
                         <i class="fas fa-phone-alt"></i>
@@ -1068,14 +1099,14 @@
             <!-- 2. قسم اللوغو والنص في الوسط (مزاح لليسار والأعلى لتناسق مثالى) -->
             <div class="footer-col footer-brand-col">
                 <div class="footer-logo-wrapper">
-                    <img src="logo.png" alt="Logo Qiblatouna">
+                    <img width="600" height="200" src="logo.png" alt="Logo Qiblatouna">
                 </div>
                 <p class="footer-description">Tout comme la qibla dans la prière, notre plateforme sera votre direction pour chercher le savoir et approfondir votre compréhension de la religion.</p>
             </div>
 
             <!-- 3. قسم متابعتنا على اليمين -->
             <div class="footer-col footer-social-col">
-                <h4 class="footer-heading">Suivez-nous</h4>
+                <h3 class="footer-heading">Suivez-nous</h3>
                 <p class="footer-social-text">Retrouvez nos actualités sur nos réseaux sociaux :</p>
                 <div class="social-links">
                     <a href="https://www.facebook.com/profile.php?id=61593973589925" class="social-icon facebook" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>

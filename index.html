@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://qiblatouna.netlify.app/">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Qiblatouna Académie","alternateName":"Qiblatouna","url":"https://qiblatouna.netlify.app/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://qiblatouna.netlify.app/#website","name":"Qiblatouna Académie","alternateName":"Qiblatouna","url":"https://qiblatouna.netlify.app/","publisher":{"@id":"https://qiblatouna.netlify.app/#organization"}},{"@type":"EducationalOrganization","@id":"https://qiblatouna.netlify.app/#organization","name":"Qiblatouna Académie","alternateName":"Qiblatouna","url":"https://qiblatouna.netlify.app/","logo":"https://qiblatouna.netlify.app/logo.png","image":"https://qiblatouna.netlify.app/og-image-2.jpg","description":"Cours en ligne d'arabe, de Coran et de sciences islamiques pour enfants, adolescents et adultes.","email":"qiblatouna@gmail.com","telephone":"+213555483522","contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+213555483522","email":"qiblatouna@gmail.com","availableLanguage":["French","Arabic"]},"sameAs":["https://www.facebook.com/profile.php?id=61593973589925","https://www.instagram.com/qiblatouna/","https://tiktok.com/@qiblatouna","https://www.youtube.com/@Qiblatouna","https://t.me/qiblatouna"]}]}</script>
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="preload" as="image" href="hero-mobile-3.jpg" media="(max-width: 768px)" fetchpriority="high">
     <!-- Fonts Google -->
@@ -850,6 +850,7 @@
         .btn-contact.btn-telegram { background-color: #0073ad; }
 
         /* Grand titre : police plus lisse */
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
         .hero .hero-left h1 { font-family: 'Cinzel', serif; font-weight: 700; letter-spacing: 1px; line-height: 1.2; }
 
     </style>
@@ -880,7 +881,7 @@
     <section id="accueil" class="hero">
         <div class="hero-container">
             <div class="hero-left">
-                <h1>QIBLATOUNA ACADÉMIE</h1>
+                <h1>QIBLATOUNA ACADÉMIE<span class="sr-only"> – Cours d'arabe et de Coran en ligne</span></h1>
                 <p class="hero-text">
                     Votre académie d'excellence pour l'apprentissage en ligne de la Langue Arabe, du Coran et des Sciences Islamiques. Des parcours sur mesure pour enfants, adolescents et adultes.
                 </p>
@@ -922,7 +923,7 @@
             </div>
         </div>
         <div class="section-cta">
-            <a href="https://wa.me/213555483522?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20s%C3%A9ance%20d%27essai%20gratuite.%20%28site-etapes%29" class="btn-contact btn-essai" target="_blank" rel="noopener noreferrer" data-goatcounter-click="clic/essai-gratuit" data-goatcounter-title="clic/essai-gratuit">Réserver ma séance gratuite</a>
+            <a href="https://wa.me/213555483522?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20s%C3%A9ance%20d%27essai%20gratuite.%20%28site-etapes%29" class="btn-contact btn-essai" target="_blank" rel="noopener noreferrer" data-goatcounter-click="clic/etapes-essai-gratuit" data-goatcounter-title="clic/etapes-essai-gratuit">Réserver ma séance gratuite</a>
         </div>
     </section>
 
@@ -1099,6 +1100,10 @@
                     <li>
                         <i class="fab fa-telegram"></i>
                         <a href="https://t.me/+213555483522" target="_blank" rel="noopener noreferrer" data-goatcounter-click="clic/pied-telegram" data-goatcounter-title="clic/pied-telegram">Telegram</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:qiblatouna@gmail.com" data-goatcounter-click="clic/pied-email" data-goatcounter-title="clic/pied-email">qiblatouna@gmail.com</a>
                     </li>
                 </ul>
             </div>
